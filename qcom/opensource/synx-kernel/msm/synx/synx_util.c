@@ -876,7 +876,7 @@ struct synx_map_entry *synx_util_insert_to_map(
 	struct synx_coredata *synx_obj,
 	u32 h_synx, u32 flags)
 {
-	struct synx_map_entry *map_entry;
+	struct synx_map_entry *map_entry = NULL;
 
 	map_entry = kzalloc(sizeof(*map_entry), GFP_KERNEL);
 	if (IS_ERR_OR_NULL(map_entry))
